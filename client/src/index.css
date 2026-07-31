@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(45, 100%, 96%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+  
+  /* Custom colors for ADHD-friendly design */
+  --coral: hsl(9, 100%, 80%);
+  --mint: hsl(146, 64%, 87%);
+  --sunny: hsl(51, 100%, 60%);
+  --lavender: hsl(248, 100%, 84%);
+  --sky: hsl(197, 71%, 73%);
+  --peach: hsl(28, 100%, 76%);
+  --cream: hsl(45, 100%, 96%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased text-foreground;
+    background: linear-gradient(135deg, var(--cream) 0%, hsl(0, 0%, 100%) 50%, hsl(197, 71%, 73%, 0.2) 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .availability-available {
+    @apply bg-green-400 hover:bg-green-500 text-white;
+  }
+  
+  .availability-partial {
+    @apply bg-yellow-400 hover:bg-yellow-500 text-white;
+  }
+  
+  .availability-unavailable {
+    @apply bg-red-400 hover:bg-red-500 text-white;
+  }
+  
+  .day-monday {
+    background-color: hsl(197, 71%, 73%, 0.4);
+  }
+  
+  .day-tuesday {
+    background-color: hsl(146, 64%, 87%, 0.4);
+  }
+  
+  .day-wednesday {
+    background-color: hsl(248, 100%, 84%, 0.4);
+  }
+  
+  .day-thursday {
+    background-color: hsl(28, 100%, 76%, 0.4);
+  }
+  
+  .day-friday {
+    background-color: hsl(51, 100%, 60%, 0.4);
+  }
+  
+  .day-saturday {
+    background-color: hsl(9, 100%, 80%, 0.4);
+  }
+  
+  .day-sunday {
+    background-color: hsl(248, 100%, 84%, 0.4);
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-wiggle {
+    animation: wiggle 1s ease-in-out infinite;
+  }
+  
+  .animate-bounce-slow {
+    animation: bounce 3s infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 4s infinite;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes wiggle {
+  0%, 7% { transform: rotateZ(0); }
+  15% { transform: rotateZ(-15deg); }
+  20% { transform: rotateZ(10deg); }
+  25% { transform: rotateZ(-10deg); }
+  30% { transform: rotateZ(6deg); }
+  35% { transform: rotateZ(-4deg); }
+  40%, 100% { transform: rotateZ(0); }
+}
+
+.team-member-card {
+  transition: all 0.3s ease;
+}
+
+.team-member-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.availability-block {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.availability-block:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.day-header {
+  transition: all 0.3s ease;
+}
+
+.day-header:hover {
+  transform: scale(1.02);
+}
+
+.floating-action {
+  transition: all 0.3s ease;
+}
+
+.floating-action:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.modal-backdrop {
+  backdrop-filter: blur(8px);
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.grid-availability {
+  display: grid;
+  grid-template-columns: 200px repeat(7, 1fr);
+  gap: 1rem;
+  min-height: 400px;
+}
+
+@media (max-width: 768px) {
+  .grid-availability {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}

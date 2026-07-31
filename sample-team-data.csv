@@ -1,0 +1,9 @@
+name,role,email,monday,tuesday,wednesday,thursday,friday,saturday,sunday
+John Doe,Software Developer,john.doe@company.com,9:00-17:00,9:00-17:00,9:00-17:00,9:00-17:00,9:00-17:00,off,off
+Jane Smith,UI/UX Designer,jane.smith@company.com,10:00-18:00,10:00-18:00,10:00-18:00,10:00-18:00,10:00-14:00,off,off
+Mike Johnson,Project Manager,mike.johnson@company.com,8:00-16:00,8:00-16:00,8:00-16:00,8:00-16:00,8:00-16:00,off,off
+Sarah Wilson,QA Engineer,sarah.wilson@company.com,9:00-17:00,9:00-17:00,off,9:00-17:00,9:00-17:00,10:00-14:00,off
+David Brown,DevOps Engineer,david.brown@company.com,7:00-15:00,7:00-15:00,7:00-15:00,7:00-15:00,7:00-15:00,off,off
+Emma Davis,Marketing Manager,emma.davis@company.com,9:00-17:00,9:00-17:00,9:00-17:00,9:00-17:00,9:00-17:00,off,off
+Tom Anderson,Sales Representative,tom.anderson@company.com,8:00-16:00,8:00-16:00,8:00-16:00,8:00-16:00,8:00-16:00,9:00-13:00,off
+Lisa Taylor,HR Specialist,lisa.taylor@company.com,9:00-17:00,9:00-17:00,9:00-17:00,9:00-17:00,9:00-17:00,off,off
